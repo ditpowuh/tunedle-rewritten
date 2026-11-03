@@ -4,7 +4,7 @@ export function createPlayerIframe(id: number, url: string): HTMLIFrameElement {
   const iframe = document.createElement("iframe");
   iframe.name = String(id);
   iframe.id = "soundcloud" + id;
-  iframe.allow = "autoplay";
+  iframe.allow = "autoplay; encrypted-media";
   iframe.height = "0";
   iframe.src = "https://w.soundcloud.com/player/?url=" + url + "&cache=" + id;
   return iframe;
