@@ -32,12 +32,20 @@ export default defineConfig([
     rules: {
       "stylistic/comma-dangle": "warn",
       "stylistic/jsx-pascal-case": "warn",
-      "stylistic/array-bracket-spacing": "warn",
+      "stylistic/list-style": ["warn", {
+        "overrides": {
+          "{}": {
+            "empty": "never",
+            "singleLine": {
+              "spacing": "never"
+            }
+          }
+        }
+      }],
       "stylistic/arrow-spacing": "warn",
       "stylistic/jsx-equals-spacing": "warn",
       "stylistic/no-extra-semi": "warn",
       "stylistic/quotes": ["warn", "double"],
-      "stylistic/object-curly-spacing": ["warn", "never"],
       "css-modules-next/no-unused-class": "warn",
       "css-modules-next/no-undefined-class": "warn",
       "react/no-unescaped-entities": "off",
